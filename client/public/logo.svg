@@ -1,0 +1,70 @@
+<svg width="680" height="340" viewBox="0 0 680 340" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>ChemConnect FASKA Nadia — Logo</title>
+<desc>Chemistry logo with triple-orbit atom, periodic table boxes spelling CHEM, and wordmark ChemConnect</desc>
+<defs>
+  <style>
+    .lbl { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .orbit  { stroke: #7F77DD; fill: none; }
+    .nuc0   { fill: #534AB7; }
+    .nuc1   { fill: #1D9E75; }
+    .nuc2   { fill: #D85A30; }
+    .elec   { fill: #EF9F27; stroke: #854F0B; stroke-width: 1.5; }
+    .c-con  { fill: #085041; }
+    .c-nect { fill: #3C3489; }
+    .c-sub  { fill: #085041; }
+    .c-name { fill: #ffffff; }
+    .div    { stroke: #D3D1C7; }
+    .bxC rect { fill: #E1F5EE; stroke: #0F6E56; stroke-width: 1; }
+    .bxH rect { fill: #E6F1FB; stroke: #185FA5; stroke-width: 1; }
+    .bxE rect { fill: #EEEDFE; stroke: #534AB7; stroke-width: 1; }
+    .bxM rect { fill: #FAEEDA; stroke: #854F0B; stroke-width: 1; }
+    .symC { fill: #085041; } .symH { fill: #0C447C; }
+    .symE { fill: #3C3489; } .symM { fill: #633806; }
+    .bxN  { fill: #888780; }
+  </style>
+</defs>
+
+<ellipse cx="128" cy="163" rx="85" ry="24" class="orbit" stroke-width="1.5"/>
+<ellipse cx="128" cy="163" rx="85" ry="24" class="orbit" stroke-width="1.5" transform="rotate(60 128 163)"/>
+<ellipse cx="128" cy="163" rx="85" ry="24" class="orbit" stroke-width="1.5" transform="rotate(-60 128 163)"/>
+<circle cx="128" cy="163" r="15"  class="nuc0"/>
+<circle cx="128" cy="146" r="7.5" class="nuc1"/>
+<circle cx="145" cy="163" r="7.5" class="nuc2"/>
+<circle cx="128" cy="180" r="7.5" class="nuc1"/>
+<circle cx="111" cy="163" r="7.5" class="nuc2"/>
+<circle cx="213" cy="163" r="8" class="elec"/>
+<circle cx="86"  cy="89"  r="8" class="elec"/>
+<circle cx="86"  cy="237" r="8" class="elec"/>
+
+<g class="bxC">
+  <rect x="228" y="60" width="60" height="80" rx="4"/>
+  <text x="258" y="75"  class="lbl bxN"  font-size="11" text-anchor="middle">6</text>
+  <text x="258" y="116" class="lbl symC" font-size="30" font-weight="500" text-anchor="middle">C</text>
+  <text x="258" y="132" class="lbl bxN"  font-size="11" text-anchor="middle">Carbon</text>
+</g>
+<g class="bxH">
+  <rect x="294" y="60" width="60" height="80" rx="4"/>
+  <text x="324" y="75"  class="lbl bxN"  font-size="11" text-anchor="middle">1</text>
+  <text x="324" y="116" class="lbl symH" font-size="30" font-weight="500" text-anchor="middle">H</text>
+  <text x="324" y="132" class="lbl bxN"  font-size="11" text-anchor="middle">Hydrog.</text>
+</g>
+<g class="bxE">
+  <rect x="360" y="60" width="60" height="80" rx="4"/>
+  <text x="390" y="75"  class="lbl bxN"  font-size="11" text-anchor="middle">68</text>
+  <text x="390" y="116" class="lbl symE" font-size="30" font-weight="500" text-anchor="middle">E</text>
+  <text x="390" y="132" class="lbl bxN"  font-size="11" text-anchor="middle">Erbium</text>
+</g>
+<g class="bxM">
+  <rect x="426" y="60" width="60" height="80" rx="4"/>
+  <text x="456" y="75"  class="lbl bxN"  font-size="11" text-anchor="middle">101</text>
+  <text x="456" y="116" class="lbl symM" font-size="30" font-weight="500" text-anchor="middle">M</text>
+  <text x="456" y="132" class="lbl bxN"  font-size="11" text-anchor="middle">Mendel.</text>
+</g>
+
+<text x="228" y="228" class="lbl c-con"  font-size="54" font-weight="500" letter-spacing="-1">Chem</text>
+<text x="378" y="228" class="lbl c-nect" font-size="54" font-weight="500" letter-spacing="-1">Connect</text>
+
+<line x1="228" y1="250" x2="620" y2="250" class="div" stroke-width="0.5"/>
+<text x="228" y="274" class="lbl c-name" font-size="26" font-weight="700" letter-spacing="6">FASKA  NADIA</text>
+<text x="228" y="297" class="lbl c-sub" font-size="12" font-weight="400" letter-spacing="2">Chemistry · Connection · Discovery</text>
+</svg>

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ex-nomenclature-001",
+    "discipline": "Chimie Organique",
+    "annee": "L2",
+    "titre": "Nomenclature IUPAC des alcanes",
+    "questions": [
+      {
+        "enonce": "Donnez le nom IUPAC de la molécule CH₃-CH₂-CH₃",
+        "reponse_correcte": "propane",
+        "explication": "La chaîne principale contient 3 carbones, sans substituant → propane (racine 'prop' + suffixe 'ane' pour un alcane saturé)."
+      },
+      {
+        "enonce": "Quel est le nom IUPAC de CH₃-CH(CH₃)-CH₂-CH₃ ?",
+        "reponse_correcte": "2-méthylbutane",
+        "explication": "La chaîne principale comporte 4 carbones (butane). Un groupe méthyle est fixé sur le carbone n°2 → 2-méthylbutane."
+      },
+      {
+        "enonce": "Combien d'atomes d'hydrogène possède le pentane ?",
+        "reponse_correcte": "12",
+        "explication": "Formule générale des alcanes : CₙH₂ₙ₊₂. Pour n=5 : C₅H₁₂, soit 12 atomes d'hydrogène."
+      }
+    ]
+  },
+  {
+    "id": "ex-equilibres-001",
+    "discipline": "Chimie Générale",
+    "annee": "L1",
+    "titre": "Équilibres chimiques et constante d'équilibre",
+    "questions": [
+      {
+        "enonce": "Pour la réaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), exprimez la constante d'équilibre Kc.",
+        "reponse_correcte": "Kc = [NH₃]² / ([N₂][H₂]³)",
+        "explication": "Kc est le rapport des concentrations des produits sur les concentrations des réactifs, chacune élevée à leur coefficient stœchiométrique. Kc = [NH₃]² / ([N₂][H₂]³)."
+      },
+      {
+        "enonce": "Si on augmente la pression du système N₂ + 3H₂ ⇌ 2NH₃, dans quel sens l'équilibre se déplace-t-il ?",
+        "reponse_correcte": "vers la droite (formation de NH₃)",
+        "explication": "Selon le principe de Le Chatelier, augmenter la pression déplace l'équilibre dans le sens qui diminue le nombre de moles de gaz. Ici : 4 moles de réactifs → 2 moles de produits, donc déplacement vers la droite."
+      }
+    ]
+  },
+  {
+    "id": "ex-acide-base-001",
+    "discipline": "Chimie Analytique",
+    "annee": "L2",
+    "titre": "Calculs de pH — Acides et Bases",
+    "questions": [
+      {
+        "enonce": "Calculez le pH d'une solution d'acide chlorhydrique HCl à 0,01 mol/L (acide fort, totalement dissocié).",
+        "reponse_correcte": "pH = 2",
+        "explication": "HCl est un acide fort : [H₃O⁺] = [HCl] = 0,01 = 10⁻² mol/L. pH = -log[H₃O⁺] = -log(10⁻²) = 2."
+      },
+      {
+        "enonce": "Quel est le pH d'une solution de NaOH à 10⁻³ mol/L ?",
+        "reponse_correcte": "pH = 11",
+        "explication": "NaOH est une base forte : [OH⁻] = 10⁻³ mol/L, pOH = 3. pH = 14 - pOH = 14 - 3 = 11."
+      },
+      {
+        "enonce": "Quelle est la formule du pH ?",
+        "reponse_correcte": "pH = -log[H₃O⁺]",
+        "explication": "Le pH (potentiel Hydrogène) est défini comme le logarithme décimal négatif de la concentration en ions hydronium H₃O⁺ : pH = -log[H₃O⁺]."
+      }
+    ]
+  },
+  {
+    "id": "ex-thermodynamique-001",
+    "discipline": "Chimie Physique",
+    "annee": "L2",
+    "titre": "Enthalpie et énergie libre",
+    "questions": [
+      {
+        "enonce": "Une réaction a ΔH = -200 kJ/mol et ΔS = +50 J/(mol·K) à 298 K. Calculez ΔG.",
+        "reponse_correcte": "ΔG = -214,9 kJ/mol",
+        "explication": "ΔG = ΔH - TΔS = -200 000 - (298 × 50) = -200 000 - 14 900 = -214 900 J/mol ≈ -214,9 kJ/mol. La réaction est spontanée."
+      },
+      {
+        "enonce": "Quelle est l'unité de l'entropie dans le système international ?",
+        "reponse_correcte": "J/(mol·K)",
+        "explication": "L'entropie S s'exprime en joules par mole et par kelvin : J·mol⁻¹·K⁻¹ ou J/(mol·K)."
+      }
+    ]
+  }
+]

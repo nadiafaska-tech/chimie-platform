@@ -1,0 +1,15 @@
+{
+  "name": "chemconnect",
+  "version": "1.0.0",
+  "description": "Plateforme pédagogique de chimie",
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && node server.js",
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm start --prefix client"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

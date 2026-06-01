@@ -1,0 +1,115 @@
+[
+  {
+    "id": "qcm-thermodynamique-001",
+    "discipline": "Chimie Physique",
+    "annee": "L2",
+    "titre": "QCM — Thermodynamique Chimique",
+    "questions": [
+      {
+        "enonce": "Quelle est l'unité de l'énergie dans le Système International ?",
+        "options": ["Joule (J)", "Newton (N)", "Pascal (Pa)", "Watt (W)"],
+        "bonne_reponse": 0,
+        "explication": "L'énergie se mesure en Joules (J) dans le SI. 1 J = 1 kg·m²·s⁻²."
+      },
+      {
+        "enonce": "Pour une réaction spontanée à température et pression constantes, la variation d'énergie libre de Gibbs ΔG est :",
+        "options": ["ΔG > 0", "ΔG = 0", "ΔG < 0", "ΔG = 1"],
+        "bonne_reponse": 2,
+        "explication": "Une réaction spontanée libère de l'énergie libre : ΔG < 0. Si ΔG > 0, la réaction n'est pas spontanée. Si ΔG = 0, le système est à l'équilibre."
+      },
+      {
+        "enonce": "Le premier principe de la thermodynamique exprime :",
+        "options": ["L'entropie de l'univers augmente", "La conservation de l'énergie", "L'impossibilité d'atteindre le zéro absolu", "La spontanéité des processus"],
+        "bonne_reponse": 1,
+        "explication": "Le premier principe (loi de conservation de l'énergie) : ΔU = Q + W. L'énergie ne peut ni être créée ni détruite, seulement convertie."
+      },
+      {
+        "enonce": "L'enthalpie standard de formation d'un élément pur dans son état le plus stable est :",
+        "options": ["+100 kJ/mol", "-100 kJ/mol", "0 kJ/mol", "Indéfinie"],
+        "bonne_reponse": 2,
+        "explication": "Par convention, l'enthalpie standard de formation de tout élément dans son état standard de référence est égale à zéro."
+      },
+      {
+        "enonce": "La loi de Hess stipule que :",
+        "options": [
+          "L'enthalpie dépend du chemin suivi",
+          "L'enthalpie d'une réaction est indépendante du chemin réactionnel",
+          "L'entropie est toujours positive",
+          "L'énergie libre est nulle à l'équilibre"
+        ],
+        "bonne_reponse": 1,
+        "explication": "La loi de Hess : l'enthalpie d'une réaction est la même quel que soit le chemin suivi, car H est une fonction d'état."
+      }
+    ]
+  },
+  {
+    "id": "qcm-organique-001",
+    "discipline": "Chimie Organique",
+    "annee": "L2",
+    "titre": "QCM — Réactivité Organique",
+    "questions": [
+      {
+        "enonce": "Quel est le produit de l'addition de HBr sur le propène selon la règle de Markovnikov ?",
+        "options": ["1-bromopropane", "2-bromopropane", "1,2-dibromopropane", "3-bromopropane"],
+        "bonne_reponse": 1,
+        "explication": "Règle de Markovnikov : H se fixe sur le carbone le plus hydrogéné, Br sur le carbone le plus substitué. CH₂=CH-CH₃ + HBr → CH₃-CHBr-CH₃ (2-bromopropane)."
+      },
+      {
+        "enonce": "Quel type de mécanisme intervient dans la réaction de substitution nucléophile du bromométhane avec NaOH ?",
+        "options": ["SN1", "SN2", "E1", "E2"],
+        "bonne_reponse": 1,
+        "explication": "CH₃Br est un carbone primaire très peu encombré → mécanisme SN2 (substitution nucléophile bimoléculaire, en une seule étape avec inversion de Walden)."
+      },
+      {
+        "enonce": "Parmi les composés suivants, lequel est un aldéhyde ?",
+        "options": ["CH₃-CO-CH₃", "CH₃-CHO", "CH₃-COOH", "CH₃-CO-O-CH₃"],
+        "bonne_reponse": 1,
+        "explication": "CH₃-CHO est l'éthanal (acétaldéhyde), un aldéhyde (groupe -CHO en bout de chaîne). CH₃COCH₃ est une cétone, CH₃COOH un acide carboxylique."
+      },
+      {
+        "enonce": "La réaction de saponification d'un ester produit :",
+        "options": ["Un acide carboxylique et un alcool", "Un sel d'acide carboxylique et un alcool", "Un aldéhyde et de l'eau", "Un ester différent"],
+        "bonne_reponse": 1,
+        "explication": "La saponification (hydrolyse basique d'un ester) produit un carboxylate (sel) et un alcool : RCOOR' + NaOH → RCOONa + R'OH."
+      }
+    ]
+  },
+  {
+    "id": "qcm-generale-l1-001",
+    "discipline": "Chimie Générale",
+    "annee": "L1",
+    "titre": "QCM — Chimie Générale L1",
+    "questions": [
+      {
+        "enonce": "Le numéro atomique Z d'un élément est égal à :",
+        "options": ["Au nombre de neutrons", "Au nombre de protons", "Au nombre de masse", "Au nombre d'électrons de valence"],
+        "bonne_reponse": 1,
+        "explication": "Le numéro atomique Z = nombre de protons dans le noyau. Pour un atome neutre, Z = nombre d'électrons également."
+      },
+      {
+        "enonce": "Quelle est la configuration électronique de l'ion Na⁺ ?",
+        "options": ["1s² 2s² 2p⁶ 3s¹", "1s² 2s² 2p⁶", "1s² 2s² 2p⁶ 3s² 3p⁶", "1s² 2s² 2p⁵"],
+        "bonne_reponse": 1,
+        "explication": "Na (Z=11) : 1s² 2s² 2p⁶ 3s¹. Na⁺ perd 1 électron (3s¹) → 1s² 2s² 2p⁶ (isoélectronique du gaz noble néon)."
+      },
+      {
+        "enonce": "La molécule d'eau H₂O a une géométrie :",
+        "options": ["Linéaire", "Trigonale plane", "Coudée (angulaire)", "Tétraédrique"],
+        "bonne_reponse": 2,
+        "explication": "L'oxygène possède 2 doublets liants et 2 doublets non liants (VSEPR). Les doublets libres repoussent plus que les liants → géométrie coudée, angle H-O-H ≈ 104,5°."
+      },
+      {
+        "enonce": "Quel est le pH d'une solution neutre à 25°C ?",
+        "options": ["0", "7", "14", "1"],
+        "bonne_reponse": 1,
+        "explication": "À 25°C, l'eau pure se dissocie légèrement : [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L → pH = 7. C'est la neutralité."
+      },
+      {
+        "enonce": "La constante de Faraday F représente :",
+        "options": ["La charge d'un proton", "La charge d'une mole d'électrons", "La constante d'Avogadro", "L'énergie d'ionisation"],
+        "bonne_reponse": 1,
+        "explication": "F = charge d'une mole d'électrons = NA × e = 6,022×10²³ × 1,602×10⁻¹⁹ ≈ 96 485 C/mol."
+      }
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+import React, { useState } from 'react';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { motion } from 'framer-motion';
+import { useAuth } from '../context/AuthContext';
+import { useLanguage } from '../context/LanguageContext';
+
+export default function Login() {
+  const { login } = useAuth();
+  const { t } = useLanguage();
+  const navigate = useNavigate();
+  const location = useLocation();
+  const from = location.state?.from || '/cours';
+  const [form, setForm] = useState({ email: '', password: '' });
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+
+  const handleChange = e => setForm({ ...form, [e.target.name]: e.target.value });
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError('');
+    setLoading(true);
+    try {
+      const user = await login(form.email, form.password);
+      navigate(user.role === 'admin' ? '/dashboard' : from);
+    } catch (err) {
+      setError(err.response?.data?.message || t('login_error'));
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-navy-900 to-navy-700 flex items-center justify-center px-4 pt-16">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.95, y: 20 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ duration: 0.4 }}
+        className="bg-white rounded-2xl shadow-2xl p-8 w-full max-w-md"
+      >
+        <div className="text-center mb-8">
+          <div className="w-14 h-14 bg-navy-700 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">⚗</div>
+          <h1 className="text-2xl font-bold text-navy-800">{t('login_title')}</h1>
+          <p className="text-gray-500 text-sm mt-1">{t('login_subtitle')}</p>
+        </div>
+
+        {error && (
+          <motion.div
+            initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }}
+            className="bg-red-50 border border-red-200 text-red-700 rounded-lg px-4 py-3 text-sm mb-6"
+          >
+            {error}
+          </motion.div>
+        )}
+
+        <form onSubmit={handleSubmit} className="space-y-5">
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">{t('login_email')}</label>
+            <input
+              type="email" name="email" value={form.email} onChange={handleChange}
+              required autoFocus
+              placeholder={t('login_email_ph')}
+              className="input-field"
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">{t('login_password')}</label>
+            <input
+              type="password" name="password" value={form.password} onChange={handleChange}
+              required
+              placeholder="••••••••"
+              className="input-field"
+            />
+          </div>
+          <button
+            type="submit" disabled={loading}
+            className="w-full btn-primary py-3 text-base disabled:opacity-60"
+          >
+            {loading ? (
+              <span className="flex items-center justify-center gap-2">
+                <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                {t('login_loading')}
+              </span>
+            ) : t('login_btn')}
+          </button>
+        </form>
+
+        <p className="text-center text-sm text-gray-600 mt-6">
+          {t('login_no_acct')}{' '}
+          <Link to="/inscription" className="text-cyan-600 font-semibold hover:underline">
+            {t('login_reg_link')}
+          </Link>
+        </p>
+      </motion.div>
+    </div>
+  );
+}

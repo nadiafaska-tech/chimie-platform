@@ -1,0 +1,128 @@
+[
+  {
+    "id": "chimie-generale-l1-ch1",
+    "titre": "Structure de l'atome",
+    "annee": "L1",
+    "discipline": "Chimie Générale",
+    "description": "Comprendre la structure de l'atome : noyau, électrons, nombres quantiques et configuration électronique.",
+    "chapitres": [
+      {
+        "titre": "Le noyau atomique",
+        "contenu": "L'atome est composé d'un noyau central chargé positivement, constitué de protons et de neutrons (nucléons), et d'un nuage d'électrons chargés négativement qui gravitent autour du noyau. Le numéro atomique Z est égal au nombre de protons. Le nombre de masse A est égal à la somme des protons et des neutrons."
+      },
+      {
+        "titre": "Les nombres quantiques",
+        "contenu": "La position d'un électron dans l'atome est décrite par 4 nombres quantiques : n (principal), l (secondaire ou azimutal), ml (magnétique) et ms (de spin). Le nombre principal n définit la couche électronique et peut prendre les valeurs entières 1, 2, 3... Le nombre azimotal l définit la sous-couche et varie de 0 à n-1."
+      },
+      {
+        "titre": "Configuration électronique",
+        "contenu": "La configuration électronique d'un atome décrit la répartition des électrons dans ses orbitales atomiques. On utilise les règles de Klechkowski et de Hund pour remplir les orbitales dans l'ordre croissant d'énergie. Exemple : le carbone (Z=6) a la configuration 1s² 2s² 2p²."
+      }
+    ]
+  },
+  {
+    "id": "chimie-generale-l1-ch2",
+    "titre": "Liaisons chimiques",
+    "annee": "L1",
+    "discipline": "Chimie Générale",
+    "description": "Étude des différents types de liaisons chimiques : covalente, ionique, métallique, et interactions faibles.",
+    "chapitres": [
+      {
+        "titre": "La liaison covalente",
+        "contenu": "La liaison covalente résulte du partage d'une ou plusieurs paires d'électrons entre deux atomes. Elle est décrite par la théorie de Lewis. Une liaison simple met en jeu 2 électrons, une double liaison 4 électrons et une triple liaison 6 électrons. La polarité d'une liaison dépend de la différence d'électronégativité entre les atomes."
+      },
+      {
+        "titre": "La liaison ionique",
+        "contenu": "La liaison ionique résulte du transfert d'électrons d'un atome à un autre, créant des ions de charges opposées qui s'attirent électrostatiquement. Elle se forme généralement entre un métal (faible électronégativité) et un non-métal (forte électronégativité). Exemple : NaCl (Na⁺ + Cl⁻)."
+      },
+      {
+        "titre": "Interactions intermoléculaires",
+        "contenu": "Les interactions de Van der Waals, les liaisons hydrogène et les forces de London sont des interactions faibles entre molécules. La liaison hydrogène se forme entre un atome H lié à N, O ou F et un autre atome électronégatif. Ces interactions expliquent les propriétés physiques des substances (points de fusion, d'ébullition, solubilité)."
+      }
+    ]
+  },
+  {
+    "id": "chimie-organique-l2-ch1",
+    "titre": "Introduction à la Chimie Organique",
+    "annee": "L2",
+    "discipline": "Chimie Organique",
+    "description": "Fondements de la chimie organique : hydrocarbures, groupes fonctionnels, nomenclature IUPAC et isomérie.",
+    "chapitres": [
+      {
+        "titre": "Les hydrocarbures",
+        "contenu": "Les hydrocarbures sont des composés organiques ne contenant que du carbone et de l'hydrogène. Les alcanes (CnH2n+2) sont saturés, les alcènes (CnH2n) contiennent une double liaison C=C, les alcynes (CnH2n-2) une triple liaison. Les hydrocarbures aromatiques contiennent un ou plusieurs cycles benzéniques."
+      },
+      {
+        "titre": "Nomenclature IUPAC",
+        "contenu": "La nomenclature IUPAC permet de nommer les composés organiques de manière systématique. On identifie la chaîne carbonée la plus longue (chaîne principale), on numérote les carbones depuis l'extrémité la plus proche du substituant, et on nomme les substituants par ordre alphabétique avec leur position. Exemple : 2-méthylpropane, 3-éthyl-2-méthylpentane."
+      },
+      {
+        "titre": "L'isomérie",
+        "contenu": "Deux composés sont isomères s'ils ont la même formule brute mais des structures différentes. L'isomérie de constitution (ou structurale) concerne les squelettes carbonés différents. La stéréoisomérie concerne la disposition spatiale des atomes : l'isomérie géométrique (cis/trans) et l'isomérie optique (énantiomères, diastéréoisomères)."
+      }
+    ]
+  },
+  {
+    "id": "thermodynamique-l2-ch1",
+    "titre": "Premier et Second Principes de la Thermodynamique",
+    "annee": "L2",
+    "discipline": "Chimie Physique",
+    "description": "Maîtriser les deux premiers principes de la thermodynamique et leurs applications aux systèmes chimiques.",
+    "chapitres": [
+      {
+        "titre": "Premier principe : conservation de l'énergie",
+        "contenu": "Le premier principe stipule que l'énergie interne U d'un système est une fonction d'état. Pour toute transformation, ΔU = Q + W, où Q est l'échange de chaleur et W le travail échangé. Pour une réaction à pression constante, la chaleur échangée est l'enthalpie ΔH = ΔU + PΔV. L'enthalpie standard de réaction se calcule à partir des enthalpies de formation."
+      },
+      {
+        "titre": "Second principe : entropie et irréversibilité",
+        "contenu": "Le second principe introduit l'entropie S, fonction d'état qui mesure le désordre du système. Pour un processus irréversible (spontané), ΔS_univers > 0. L'entropie standard de réaction ΔrS° se calcule à partir des entropies molaires standards des réactifs et produits."
+      },
+      {
+        "titre": "Énergie libre de Gibbs",
+        "contenu": "L'énergie libre de Gibbs G = H - TS est la grandeur clé pour prédire la spontanéité d'une réaction à température et pression constantes. Si ΔrG < 0 : réaction spontanée (exergonique). Si ΔrG > 0 : réaction non spontanée. Si ΔrG = 0 : équilibre chimique. La relation ΔrG° = -RT ln K relie l'énergie libre à la constante d'équilibre."
+      }
+    ]
+  },
+  {
+    "id": "chimie-analytique-l2-ch1",
+    "titre": "Titrages et Analyses Volumétriques",
+    "annee": "L2",
+    "discipline": "Chimie Analytique",
+    "description": "Maîtriser les techniques de titrages acido-basiques, complexométriques et d'oxydo-réduction.",
+    "chapitres": [
+      {
+        "titre": "Titrage acido-basique",
+        "contenu": "Un titrage acido-basique permet de déterminer la concentration d'un acide ou d'une base par neutralisation avec un réactif de concentration connue (titrant). Le point équivalent est détecté par un indicateur coloré ou potentiométriquement. Le pH à l'équivalence dépend de la nature de l'acide et de la base (fort ou faible). Courbes de neutralisation : calcul du pH à chaque étape."
+      },
+      {
+        "titre": "Titrage par complexation",
+        "contenu": "L'EDTA (acide éthylènediaminetétraacétique) est un agent chélatant qui forme des complexes stables 1:1 avec la plupart des ions métalliques. Le titrage complexométrique est utilisé pour doser des ions Ca²⁺, Mg²⁺, Zn²⁺, etc. Le point équivalent est détecté par un indicateur métallochromatique (ex : ériochrome noir T)."
+      },
+      {
+        "titre": "Titrage d'oxydo-réduction",
+        "contenu": "Les titrages rédox mettent en jeu un transfert d'électrons entre l'analyte et le titrant. Le permanganate de potassium (KMnO₄) est un oxydant fort utilisé en milieu acide. La loi de Faraday et les demi-équations permettent de calculer les quantités en jeu. Exemples : dosage du fer(II) par permanganatométrie, du dioxyde de soufre par iodométrie."
+      }
+    ]
+  },
+  {
+    "id": "chimie-inorganique-l3-ch1",
+    "titre": "Chimie de Coordination",
+    "annee": "L3",
+    "discipline": "Chimie Inorganique",
+    "description": "Complexes de coordination : nomenclature, structure, théorie des champs de ligands, propriétés magnétiques et spectroscopiques.",
+    "chapitres": [
+      {
+        "titre": "Les complexes de coordination",
+        "contenu": "Un complexe de coordination est formé d'un ion métallique central (acide de Lewis) entouré de ligands (bases de Lewis) reliés par des liaisons de coordination. Le nombre de coordination est le nombre de liaisons métal-ligand. Exemples : [Fe(CN)₆]³⁻ (hexacyanoferrate(III), NC = 6), [Cu(NH₃)₄]²⁺ (NC = 4)."
+      },
+      {
+        "titre": "Théorie du champ cristallin",
+        "contenu": "La théorie du champ cristallin (TCC) décrit l'influence des ligands sur les orbitales d des métaux de transition. Dans un champ octaédrique, les orbitales d se divisent en deux groupes : t2g (d(xy), d(xz), d(yz)) et eg (d(x²-y²), d(z²)). L'écart énergétique Δo dépend du métal et des ligands (série spectrochimique)."
+      },
+      {
+        "titre": "Propriétés spectroscopiques et magnétiques",
+        "contenu": "Les complexes de métaux de transition présentent souvent des couleurs dues aux transitions d-d. La règle de sélection de Laporte interdit les transitions d-d pures, mais elles sont possibles grâce aux distorsions vibrationnelles. Les propriétés magnétiques (paramagnétique vs diamagnétique) dépendent du nombre d'électrons non appariés dans les orbitales t2g et eg."
+      }
+    ]
+  }
+]
